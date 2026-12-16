@@ -72,7 +72,7 @@ Built and published using Dify.
 ## 📸 Project Screenshots
 
 ### Workflow Architecture
-![CampusGPT Workflow](./screenshots/campusgpt-workflow.png.png)
+![CampusGPT Workflow](https://raw.githubusercontent.com/Lakshman2007blip/campusgpt-rag-assistant/main/screenshots/campusgpt-workflow.png.png)
 
 ### Chatbot Demo
-![CampusGPT Demo](./screenshots/campusgpt-demo.png.png)
+![CampusGPT Demo](https://raw.githubusercontent.com/Lakshman2007blip/campusgpt-rag-assistant/main/screenshots/campusgpt-demo.png.png)
