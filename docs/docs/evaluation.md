@@ -23,9 +23,9 @@ Knowledge Base| Three sample TXT documents
 
 Knowledge Base Documents
 
-1. Academic_Regulations.txt
-2. Course_Registration.txt
-3. Student_FAQ.txt
+1. "Academic_Regulations.txt"
+2. "Course_Registration.txt"
+3. "Student_FAQ.txt"
 
 3. Test Cases
 
