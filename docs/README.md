@@ -85,4 +85,4 @@ Built and published using Dify.
 
 ## 🏗️ RAG Architecture
 
-See the [CampusGPT RAG Architecture Diagram](docs/architecture-diagram.md).
+[View CampusGPT RAG Architecture Diagram](https://github.com/Lakshman2007blip/campusgpt-rag-assistant/blob/main/docs/architecture-diagram.md)
