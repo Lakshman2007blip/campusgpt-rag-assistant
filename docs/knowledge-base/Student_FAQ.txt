@@ -1,0 +1,21 @@
+﻿CAMPUS UNIVERSITY
+STUDENT FREQUENTLY ASKED QUESTIONS
+Sample document - Fictional university - Version 1.0
+
+Q1. What is the minimum attendance requirement?
+Students must maintain at least 75% attendance.
+
+Q2. How are final grades calculated?
+Internal assessments contribute 40%, while end-semester examinations contribute 60%.
+
+Q3. Can students change their registered courses?
+Yes. Eligible courses can be added or dropped during the designated registration period.
+
+Q4. What happens if a student misses the registration deadline?
+Changes after the deadline require academic approval.
+
+Q5. Are prerequisites required for every course?
+No. Only courses with specified prerequisite requirements require students to complete those prerequisites.
+
+Q6. What is plagiarism?
+Plagiarism is presenting someone else's work as your own. It is prohibited under the academic integrity policy.

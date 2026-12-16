@@ -1,0 +1,25 @@
+CAMPUS UNIVERSITY
+ACADEMIC REGULATIONS
+Sample document - Fictional university - Version 1.0
+
+1. ATTENDANCE POLICY
+Minimum required attendance: 75%.
+Students below the minimum may be restricted from appearing for examinations.
+Attendance is recorded for every scheduled class.
+
+2. EXAMINATION POLICY
+Internal assessments contribute 40% of the final grade.
+End-semester examinations contribute 60%.
+Students must satisfy the examination eligibility requirements.
+
+3. GRADING SYSTEM
+90-100: A
+80-89: B
+70-79: C
+60-69: D
+Below 60: F
+
+4. ACADEMIC INTEGRITY
+Plagiarism is prohibited.
+Students must submit original academic work.
+Violations may result in disciplinary action.

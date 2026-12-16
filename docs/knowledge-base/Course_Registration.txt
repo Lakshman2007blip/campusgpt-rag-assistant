@@ -1,0 +1,21 @@
+                                         CAMPUS UNIVERSITY
+COURSE REGISTRATION GUIDE
+Sample document - Fictional university - Version 1.0
+
+1. CREDIT SYSTEM
+Every course has an assigned credit value.
+Students must complete the required credits to graduate.
+Theory and practical courses may carry different credits.
+
+2. REGISTRATION
+Students must register for courses before the semester begins.
+Course registration is subject to prerequisite requirements.
+Students should verify their registered courses before the deadline.
+
+3. ADDING AND DROPPING COURSES
+Students may add or drop eligible courses during the designated registration period.
+Changes after the deadline require academic approval.
+
+4. PREREQUISITES
+Some advanced courses require students to complete specific prerequisite courses.
+Students who have not met prerequisites may not register for those courses.
