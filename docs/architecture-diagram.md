@@ -1,3 +1,6 @@
+# CampusGPT RAG Architecture
+
+```mermaid
 flowchart TD
     A[User asks a question] --> B[Dify Workflow]
     B --> C[Knowledge Retrieval]
