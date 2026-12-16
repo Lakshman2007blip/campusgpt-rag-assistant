@@ -68,3 +68,11 @@ Future Improvements
 Project Platform
 
 Built and published using Dify.
+
+## 📸 Project Screenshots
+
+### Workflow Architecture
+![CampusGPT Workflow](screenshots/campusgpt-workflow.png.png)
+
+### Chatbot Demo
+![CampusGPT Demo](screenshots/campusgpt-demo.png.png)
