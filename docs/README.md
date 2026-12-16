@@ -82,3 +82,7 @@ Built and published using Dify.
 
 ### Chatbot Demo
 ![CampusGPT Demo](https://raw.githubusercontent.com/Lakshman2007blip/campusgpt-rag-assistant/main/screenshots/campusgpt-demo.png.png)
+
+## 🏗️ RAG Architecture
+
+See the [CampusGPT RAG Architecture Diagram](docs/architecture-diagram.md).
