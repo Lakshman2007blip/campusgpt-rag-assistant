@@ -5,6 +5,12 @@ CampusGPT – University Knowledge Assistant
 
 CampusGPT is a no-code Retrieval-Augmented Generation (RAG) application built using Dify. It helps students find information from university knowledge documents through a conversational interface.
 
+## 🚀 Live Demo
+
+Try CampusGPT here:
+
+[*Open CampusGPT*](https://udify.app/chat/BRRPIDDJYg9mjOCb)
+
 Project Overview
 
 CampusGPT retrieves relevant information from uploaded documents and uses a Large Language Model (LLM) to generate context-grounded answers with source citations.
